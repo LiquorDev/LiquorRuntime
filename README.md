@@ -1,6 +1,6 @@
 # LIQUOR
 
-> **Liquor is a renamed, modified version of [VODKA](https://github.com/skuza-oss/vodka) by skuza** (GPL-3.0-or-later), changed on 2026-12-24. It is not an official VODKA release. Automatic updates point to a non-existent address.
+> **Liquor is a improved version of VODKA by skuza** (GPL-3.0-or-later), changed on 2026-12-24. It is not an official VODKA release. Automatic updates point to a non-existent address.
 
 LIQUOR is a high-performance standalone Windows x64 fork of `larp`, an Xbox Series compatibility layer. It runs the title from a copy you supply and focuses on pushing rendered frame rates, VRAM stability, and effortless PC setup.
 
